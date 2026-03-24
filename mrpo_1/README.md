@@ -55,7 +55,7 @@ scripts/          — SQL миграции
 ![alt](./images/2.png)
 
 ## Заказы
-![alt](./images/4.png)
+![alt](./images/3.png)
 
 ## ER-диаграмма
 ![ER-диаграмма](./images/er.jpg)
