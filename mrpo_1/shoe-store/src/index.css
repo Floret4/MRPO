@@ -1,0 +1,373 @@
+/* =============================================
+   Глобальные стили согласно руководству по стилю
+   Основной фон: #FFFFFF
+   Дополнительный фон: #7FFF00
+   Акцент: #00FA9A
+   Шрифт: Times New Roman
+   ============================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =============================================
+   Типографика
+   ============================================= */
+
+h1, h2, h3 {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* =============================================
+   Кнопки
+   ============================================= */
+
+.btn {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 14px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.15s, background-color 0.15s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: #00FA9A;
+  color: #1a1a1a;
+  font-weight: bold;
+}
+
+.btn-secondary {
+  background-color: #7FFF00;
+  color: #1a1a1a;
+}
+
+.btn-danger {
+  background-color: #e53e3e;
+  color: #ffffff;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid #00FA9A;
+  color: #1a1a1a;
+}
+
+/* =============================================
+   Поля ввода
+   ============================================= */
+
+.input, .select, .textarea {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 14px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.input:focus, .select:focus, .textarea:focus {
+  border-color: #00FA9A;
+  box-shadow: 0 0 0 2px rgba(0, 250, 154, 0.25);
+}
+
+/* =============================================
+   Шапка приложения
+   ============================================= */
+
+.app-header {
+  background-color: #7FFF00;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #00FA9A;
+}
+
+.app-header__logo {
+  height: 48px;
+  object-fit: contain;
+}
+
+.app-header__title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.app-header__user {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* =============================================
+   Таблица товаров
+   ============================================= */
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.products-table th {
+  background-color: #7FFF00;
+  padding: 10px 8px;
+  text-align: left;
+  font-weight: bold;
+  border-bottom: 2px solid #00FA9A;
+  white-space: nowrap;
+}
+
+.products-table td {
+  padding: 8px;
+  border-bottom: 1px solid #e0e0e0;
+  vertical-align: middle;
+}
+
+.products-table tr:hover {
+  filter: brightness(0.95);
+  cursor: pointer;
+}
+
+/* Подсветка строк */
+.row-out-of-stock {
+  background-color: #ADD8E6;
+}
+
+.row-big-discount {
+  background-color: #2E8B57;
+  color: #ffffff;
+}
+
+/* Цена со скидкой */
+.price-original {
+  text-decoration: line-through;
+  color: red;
+  margin-right: 6px;
+}
+
+.price-discounted {
+  color: #1a1a1a;
+  font-weight: bold;
+}
+
+/* Фото товара в таблице */
+.product-thumb {
+  width: 60px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+/* =============================================
+   Панель фильтров и поиска
+   ============================================= */
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  flex-wrap: wrap;
+}
+
+.toolbar__search {
+  flex: 1;
+  min-width: 180px;
+  max-width: 320px;
+}
+
+/* =============================================
+   Страница входа
+   ============================================= */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f0f0;
+}
+
+.login-card {
+  background: #fff;
+  border: 2px solid #7FFF00;
+  border-radius: 8px;
+  padding: 40px 36px;
+  width: 360px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.login-card__logo {
+  display: block;
+  margin: 0 auto 20px;
+  max-height: 80px;
+  object-fit: contain;
+}
+
+.login-card__title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.error-message {
+  color: #e53e3e;
+  font-size: 13px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* =============================================
+   Контейнер страниц
+   ============================================= */
+
+.page-container {
+  padding: 20px 24px;
+  flex: 1;
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+/* =============================================
+   Модальное окно / форма товара
+   ============================================= */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 8px;
+  padding: 28px 32px;
+  width: 560px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}
+
+.modal__title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #7FFF00;
+  padding-bottom: 10px;
+}
+
+.modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+/* =============================================
+   Сообщения (ошибка / предупреждение / инфо)
+   ============================================= */
+
+.alert {
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.alert-error {
+  background-color: #fff5f5;
+  border: 1px solid #e53e3e;
+  color: #c53030;
+}
+
+.alert-warning {
+  background-color: #fffbeb;
+  border: 1px solid #d69e2e;
+  color: #b7791f;
+}
+
+.alert-info {
+  background-color: #ebf8ff;
+  border: 1px solid #3182ce;
+  color: #2b6cb0;
+}
+
+/* =============================================
+   Таблица заказов
+   ============================================= */
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.orders-table th {
+  background-color: #7FFF00;
+  padding: 10px 8px;
+  text-align: left;
+  font-weight: bold;
+  border-bottom: 2px solid #00FA9A;
+}
+
+.orders-table td {
+  padding: 8px;
+  border-bottom: 1px solid #e0e0e0;
+  vertical-align: middle;
+}
+
+.orders-table tr:hover {
+  background-color: #f7fff0;
+  cursor: pointer;
+}
